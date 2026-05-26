@@ -46,14 +46,9 @@ An aspiring **Java Full Stack Developer** who loves building logical backend arc
 
 ---
 
-## 📊 GitHub Stats
-
-📊 <img src="https://github-readme-stats.vercel.app/api?username=Vikki-22&show_icons=true&theme=tokyonight" alt="Vikki's GitHub Stats" />
-
----
 
 ## 📫 Connect with Me
-* 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile) *(Apni link yahan dalein)*
-* 📧 **Email:** vikki@example.com *(Apna email yahan dalein)*
+* 💼 **LinkedIn:** https://www.linkedin.com/in/vikki-chandrawanshi-73b8752bb
+* 📧 **Email:** vikkichandrawanshi@gmail.com
 
 ⭐️ From **Madhya Pradesh, India** 🇮🇳
