@@ -40,9 +40,9 @@ An aspiring **Java Full Stack Developer** who loves building logical backend arc
 * 🏦 **Bank Application System** – Java, JDBC, MySQL (Console-based banking operations)
 
  🌐 Web Development Projects (Frontend)
-* 🍔 **Food Website** – Built using HTML5 and CSS3 with a clean and responsive UI.
-* 🛋️ **Furniture Website** – A modern web template for furniture businesses using HTML5 and CSS3.
-* 🔌 **Electronics Store Website** – A complete store platform for electronic projects, developed using Bootstrap for fully responsive layouts.
+* 🍔 **Food Website** – Built using HTML5 and CSS3 with a clean and responsive UI. https://food-website-three-orcin.vercel.app/  
+* 🛋️ **Furniture Website** – A modern web template for furniture businesses using HTML5 and CSS3. https://compatto-project.vercel.app/
+* 🔌 **Electronics Store Website** – A complete store platform for electronic projects, developed using Bootstrap for fully responsive layouts. https://shop-bootstrap-project.vercel.app/ 
 
 ---
 
